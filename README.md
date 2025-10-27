@@ -1,10 +1,4 @@
 <h1 align="center">Hi 👋, I'm Bram</h1>
 <h3 align="center">A passionate developer from The Netherlands</h3>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bramsuurdje&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=bramsuurdje&theme=gruvbox&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bramsuurdje&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bramsuurdje&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
+<a href="https://gitroll.io/profile/umpoVa15fZ4V9oCMBDXLAnYHKem12" target="_blank"><img src="https://gitroll.io/api/badges/profiles/v1/umpoVa15fZ4V9oCMBDXLAnYHKem12?theme=WatchdogGradient" alt="GitRoll Profile Badge"/></a>
