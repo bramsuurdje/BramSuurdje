@@ -6,6 +6,7 @@ Most of what I write is TypeScript on Bun, and most of what I ship is small enou
 
 #### Things I'm Working on
 
+- **[discord-mcp](https://github.com/bramsuurdje/discord-mcp)**
 - **[toss](https://toss.bramsuurd.nl)**: upload a file, share a link
 - **[pluck](https://pluck.bramsuurd.nl)**: paste a link, pick a format, save the file
 - **[better-paperless-ai](https://github.com/bramsuurdje/better-paperless-ai)**: AI classification and OCR for Paperless-ngx
